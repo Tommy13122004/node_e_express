@@ -4,6 +4,9 @@ const app = express();
 
 app.use(express.json());
 
+let tarefas = [];
+
+
 app.use(
   '/tarefas/:id',
   (req,res, next) => {
@@ -20,7 +23,6 @@ app.use(
   }
 );
 
-let tarefas = [];
 
 app.get("/", (req, res) => {
   res.send("Olá, servidor!");
